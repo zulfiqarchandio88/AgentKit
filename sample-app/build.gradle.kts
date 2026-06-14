@@ -41,7 +41,6 @@ android {
 
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
-    implementation(project(":agentkit-gemini"))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)
@@ -57,7 +56,8 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
 
-    implementation(project(":agentkit-core"))
-    implementation(project(":agentkit-ui-compose"))
-    implementation(project(":agentkit-openai"))
+    implementation("com.github.zulfiqarchandio88.AgentKit:agentkit-core:1.0.0")
+    implementation("com.github.zulfiqarchandio88.AgentKit:agentkit-openai:1.0.0")
+    implementation("com.github.zulfiqarchandio88.AgentKit:agentkit-gemini:1.0.0")
+    implementation("com.github.zulfiqarchandio88.AgentKit:agentkit-ui-compose:1.0.0")
 }
